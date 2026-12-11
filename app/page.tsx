@@ -747,7 +747,7 @@ export default function NatuclinicFunnel() {
     }
     const unitInfo = userUnit ? ` Prefiro ser atendida na unidade de ${userUnit}.` : ""
     const message = `Olá! Meu nome é ${userName}. Completei minha avaliação na Natuclinic sobre ${service.title}.${unitInfo}${scheduleInfo} Gostaria de confirmar meu agendamento!`
-    window.open(`https://wa.me/5561992551867?text=${encodeURIComponent(message)}`, "_blank")
+    window.open(`https://wa.me/5561982582150?text=${encodeURIComponent(message)}`, "_blank")
   }
 
 
@@ -1071,7 +1071,7 @@ export default function NatuclinicFunnel() {
                       No momento não conseguimos te encaminhar para um atendimento, mas você pode acompanhar nossas novidades pelas redes sociais.
                     </p>
                     <Button
-                      onClick={() => window.open("https://wa.me/5561992551867", "_blank")}
+                      onClick={() => window.open("https://wa.me/5561982582150", "_blank")}
                       variant="outline"
                       className="w-full"
                     >
@@ -1294,7 +1294,7 @@ export default function NatuclinicFunnel() {
                     </div>
                     <p className="text-xs text-muted-foreground">Em caso de dúvidas ou para remarcar, entre em contato pelo WhatsApp 💕</p>
                     <Button
-                      onClick={() => window.open("https://wa.me/5561992551867", "_blank")}
+                      onClick={() => window.open("https://wa.me/5561982582150", "_blank")}
                       variant="outline"
                       className="w-full"
                     >

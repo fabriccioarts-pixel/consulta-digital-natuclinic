@@ -597,7 +597,7 @@ export default function HarmonizacaoFunnel() {
       ? ` Minhas principais preocupações são: ${complaintLabels.join(", ")}.`
       : ""
     const message = `Olá! Meu nome é ${userName}. Tenho interesse em ${service.title} na Natuclinic.${complaintText}${unitInfo} Gostaria de agendar uma avaliação!`
-    window.open(`https://wa.me/5561992551867?text=${encodeURIComponent(message)}`, "_blank")
+    window.open(`https://wa.me/5561982582150?text=${encodeURIComponent(message)}`, "_blank")
   }
 
   return (
